@@ -3,3 +3,6 @@ langgraph
 langchain-groq
 tavily-python
 python-dotenv
+python-multipart
+pymupdf
+python-docx
